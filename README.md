@@ -56,7 +56,7 @@ The output is a FASTA file named:
 <cuttlefish_prefix>.ka<kappa>.a<alpha>.ms<min_support>.ml<min_avg_length>.fasta
 ```
 
-Each record is a distinct FR variant, named `FR<id>_var<variant_id>`. Consecutive nodes are joined only when their oriented labels overlap by `k-1` bases. A non-overlapping pair splits the input path, and FR discovery continues independently on each resulting sequence block. Node orientations are used to verify overlaps and reconstruct the output sequence. Coordinates are not included; a separate mapper can locate the emitted sequences against the original FASTA.
+Each record is a distinct FR variant, named `FR<id>_var<variant_id>`. Consecutive nodes are joined only when their oriented labels overlap by `k-1` bases. A non-overlapping pair splits the input path, and FR discovery continues independently on each resulting sequence block. Node orientations are used to verify overlaps and reconstruct the output sequence. Coordinates are not included; use [FRV Mapper](https://github.com/msu-alglab/frv-mapper) to locate the emitted sequences against an original FASTA and generate BED coordinates.
 
 ```text
 >FR0_var0
